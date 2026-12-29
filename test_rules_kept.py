@@ -1,5 +1,4 @@
 import json
-import os
 import subprocess
 import sys
 import tempfile
@@ -90,9 +89,8 @@ class History(unittest.TestCase):
             for name, subject, date in (("one", "Short", "2026-12-01"), ("two", "y" * 80, "2026-12-02"), ("two", "Old", "2026-01-01")):
                 repo = Path(folder, name)
                 subprocess.run(["git", "init", "-q", repo], check=True)
-                env = {**os.environ, "GIT_AUTHOR_DATE": f"{date}T18:00:00", "GIT_COMMITTER_DATE": f"{date}T18:00:00"}
                 subprocess.run(["git", "-C", repo, "-c", "user.name=t", "-c", "user.email=t@example.com", "-c", "core.hooksPath=/dev/null",
-                                "-c", "commit.gpgsign=false", "commit", "-q", "--allow-empty", "-m", subject], env=env, check=True)
+                                "-c", "commit.gpgsign=false", "commit", "-q", "--allow-empty", "--date", f"{date}T18:00:00", "-m", subject], check=True)
             subprocess.run(["git", "-C", Path(folder, "two"), "worktree", "add", "-q", Path(folder, "copy")], check=True, capture_output=True)
             rows = rk.summarize(rk.read_history([folder], RULES, "2026-11-01"), "project")
             strangers = rk.read_history([folder], RULES, author="someone else")
