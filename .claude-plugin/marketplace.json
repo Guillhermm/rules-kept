@@ -1,0 +1,8 @@
+{
+  "name": "rules-kept",
+  "description": "Counts how often your coding agent kept each rule in CLAUDE.md.",
+  "owner": { "name": "Guilherme Almeida Zeni" },
+  "plugins": [
+    { "name": "rules-kept", "source": "./", "description": "Counts how often your coding agent kept each rule in CLAUDE.md." }
+  ]
+}

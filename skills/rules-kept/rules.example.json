@@ -1,0 +1,9 @@
+[
+  {"name": "No em dash in chat", "in": "chat", "forbid": "—"},
+  {"name": "Never ask whether to continue", "in": "chat", "forbid": "(?i)(should i (continue|proceed|keep going)|(devo|posso|quer que eu) (continu\\w+|prosseguir|prossiga|seguir))[^.\\n]{0,60}\\?"},
+  {"name": "Never push", "in": "command", "when": "^git (push|commit)\\b", "forbid": "^git push\\b"},
+  {"name": "Never skip hooks", "in": "command", "when": "^git commit\\b", "forbid": "--no-verify"},
+  {"name": "Arrow functions", "in": "file", "files": ["js", "mjs", "ts", "tsx", "jsx"], "when": "=>|^\\s*(export )?(default )?(async )?function \\w+", "forbid": "^\\s*(export )?(default )?(async )?function \\w+\\s*\\(", "ignore": ["/tmp/", "scratchpad"]},
+  {"name": "No innerHTML", "in": "file", "files": ["js", "mjs", "ts", "tsx", "jsx"], "forbid": "\\.innerHTML\\s*\\+?=(?!=)", "ignore": ["/tmp/", "scratchpad"]},
+  {"name": "Short commit subject", "in": "commit", "max": 72}
+]

@@ -1,0 +1,8 @@
+{
+  "months": [["Aug", 121, 6], ["Sep", 143, 13], ["Oct", 286, 67], ["Nov", 767, 279], ["Dec", 884, 394]],
+  "december": [
+    ["3D solar system", 27, 20], ["Space dashboard", 88, 64], ["3D town", 384, 216], ["Interactive atlas", 94, 36],
+    ["Lottery statistics", 32, 12], ["Video channel", 52, 18], ["Routing algorithms", 24, 2],
+    ["Agent setup", 71, 3], ["Papers", 25, 1]
+  ]
+}
