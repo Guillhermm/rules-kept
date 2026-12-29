@@ -66,7 +66,7 @@ The next step is to put the number in the rule and count again.
 You need Python 3.9 or later and git. There is nothing else to install.
 
 ```sh
-cd skills/rules-kept
+cd plugin/skills/rules-kept
 python3 rules_kept.py sessions                              # your recorded Claude Code sessions
 python3 rules_kept.py sessions --by agent --examples 5      # split them, and show some of the breaks
 python3 rules_kept.py history ~/projects --by project       # commit rules, from git history

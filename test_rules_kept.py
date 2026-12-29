@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent / "skills" / "rules-kept"))
+sys.path.insert(0, str(Path(__file__).resolve().parent / "plugin" / "skills" / "rules-kept"))
 import rules_kept as rk
 
 RULES = rk.load_rules(rk.HERE / "rules.example.json")
